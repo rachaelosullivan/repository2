@@ -3,5 +3,5 @@
 Here's our to do:
 
 -[x] create a new file
-- [] make our first commit
-- [] fix this typo
+-[x] make our first commit
+-[x] fix this typo
